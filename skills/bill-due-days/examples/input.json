@@ -1,0 +1,15 @@
+{
+  "total": 90,
+  "bills": [
+    {
+      "payee": "Rent",
+      "due_day": 1,
+      "amount": 80
+    },
+    {
+      "payee": "Phone",
+      "due_day": 14,
+      "amount": 10
+    }
+  ]
+}
